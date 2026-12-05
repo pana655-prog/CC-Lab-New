@@ -657,8 +657,8 @@ function mousePressed() {
   }
 }
 
-function keyPressed() {
-  if ([LEFT_ARROW, RIGHT_ARROW, UP_ARROW, DOWN_ARROW].includes(keyCode)) {
+function keyPressed(event) {
+  if ([LEFT_ARROW, RIGHT_ARROW, UP_ARROW, DOWN_ARROW].includes(event.key)) {
     return false;
   }
 }
